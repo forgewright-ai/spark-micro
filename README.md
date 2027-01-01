@@ -2,7 +2,7 @@
 
 A plugin for the [micro](https://micro-editor.github.io) editor that puts
 [spark](https://spark.forgewright.ai) -- your own AI, on your own machine
--- under one key. `Alt-s` (Option-s on a Mac) opens a `spark> ` prompt:
+-- under one key. `Alt-s` (Option-s on a Mac) opens an `sk> ` prompt:
 
     (nothing) Enter    complete at the cursor
     words              rewrite the selection, or the whole file

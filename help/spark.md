@@ -1,6 +1,6 @@
 # spark -- your own AI, in this editor
 
-Alt-s opens the `spark> ` prompt -- Option-s on a Mac (spark's Terminal
+Alt-s opens the `sk> ` prompt -- Option-s on a Mac (spark's Terminal
 profile makes Option the Meta key; Cmd-s is Terminal's own Export sheet),
 or Esc then s, quickly. What you type there decides what happens:
 

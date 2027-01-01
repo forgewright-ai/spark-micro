@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.4
+
+- The prompt reads `sk> `, the name the program has now. Alt-s opens it as
+  before, and every command and setting keeps its name.
+
 ## 1.5.3
 
 - CI proves the plugin on Fedora and openSUSE Tumbleweed too: micro from

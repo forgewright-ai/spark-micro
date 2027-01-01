@@ -35,7 +35,7 @@ The editor itself
 
 ## 2. the text, with spark
 
-One key: Alt-s. The `spark> ` prompt opens at the bottom; what you
+One key: Alt-s. The `sk> ` prompt opens at the bottom; what you
 type there decides what happens. A rewrite comes back selected -- a
 proposal, never applied silently. Answers open in a pane on the
 right; the pane is read-only and single keys act there.

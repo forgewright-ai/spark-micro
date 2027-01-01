@@ -1,7 +1,7 @@
-VERSION = "1.5.1"
+VERSION = "1.5.4"
 
 -- spark.lua -- spark in micro (the first smart tool). One key, Alt-s, opens
--- the `spark> ` prompt; Enter alone completes at the cursor, words rewrite
+-- the `sk> ` prompt; Enter alone completes at the cursor, words rewrite
 -- the selection (or write at the cursor when nothing is selected), `? words`
 -- asks in a pane on the right, `?` alone reviews, `?? words` goes on in the
 -- newest pane's thread. Every run is one call to `spark edit` (contract 10)
@@ -691,7 +691,7 @@ function prompt(bp)
         micro.InfoBar():Message("spark: still working -- one at a time")
         return
     end
-    micro.InfoBar():Prompt("spark> ", "", "spark", nil, function(resp, canceled)
+    micro.InfoBar():Prompt("sk> ", "", "spark", nil, function(resp, canceled)
         if not canceled then run(bp, resp) end
     end)
 end
